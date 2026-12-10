@@ -185,6 +185,94 @@ const projectsData: ProjectData[] = [
       },
     },
   },
+  {
+    slug: "btc-futures-decision-assistant",
+    category: "ai",
+    tags: ["ai", "automation", "trading", "mcp"],
+    relatedPostSlug: "2026-12-10-btc-futures-decision-assistant",
+    content: {
+      en: {
+        title: "BTC Futures: a decision assistant that can't place an order",
+        summary:
+          "A personal assistant for BTC perpetual futures. Claude analyses market data through read-only MCP servers and draws the result on TradingView, and a rule-based Entry Gate decides whether anything reaches me at all. Every order needs my own Accept.",
+        ctaText: "Built something that keeps you honest instead of making you faster? I'd like to hear where you drew the line.",
+        detailGroups: [
+          {
+            heading: "Analysis with Claude and MCP",
+            items: [
+              "A read-only MCP server gives Claude market snapshots, confirmed candles, indicators, levels, derivatives, higher timeframes, calendars and a regime read. Claude returns a scenario with an entry zone, stop, targets, expiry and explicit predicates, and has no way to touch an account.",
+              "A second MCP drives TradingView Desktop: one command runs a top-down technical analysis from the monthly chart down to 15 minutes and draws levels, zones and fair value gaps on the chart, with price alerts added once I approve the plan. It only draws and alerts, it never trades.",
+              "Started with BTC and now covers many altcoins (SOL, XRP, HYPE, DOGE, LINK, AVAX and more), plus gold and USD/EUR.",
+            ],
+          },
+          {
+            heading: "Entry Gate and safety",
+            items: [
+              "Closed 15-minute candles pass through hard, versioned rules: time windows, macro-event blackouts, daily and weekly loss limits, cooldown after stops. Only when every item passes is Claude asked for a view, and it can only veto.",
+              "A proposal arrives in Telegram with Accept and Reject. Accept re-checks everything against a fresh quote and sends a limit order with the stop attached. A kill switch blocks any new exposure at once.",
+              "Credentials are split by purpose: read-only keys for data, a separate trade key used only by the gate's own transport, and nothing sensitive in the repo, the MCP or Claude's context.",
+            ],
+          },
+          {
+            heading: "Terminal, Tailscale and local LLM",
+            items: [
+              "A web terminal with Now, Setups, News and macro, Results, Account and Analysis views, built around confirmed candles with every source timestamped and stale data labelled as stale.",
+              "The terminal listens only on my Tailscale network, so it is reachable from my phone and from nowhere else.",
+              "Auto-analysis renders its own charts and sends them to a local Ollama vision model next to the Claude CLI, so chart review runs on my own machine.",
+            ],
+          },
+          {
+            heading: "Edge Desk and honest findings",
+            items: [
+              "Edge Desk is a paper-only dashboard where four trading repos each vote on an instrument by fixed rules and the trade idea comes out of the votes. Nothing in it places orders.",
+              "Backtests of the rules, and a Markov/HMM regime engine, showed no real directional edge after costs. The gate's value is discipline, not prediction, and the project documents that openly.",
+              "A weekly job writes a review note per ISO week from the journal, including setups the rules refused, so the review does not learn only from the trades that survived.",
+            ],
+          },
+        ],
+      },
+      pl: {
+        title: "BTC Futures: asystent decyzji, który nie złoży zlecenia",
+        summary:
+          "Osobisty asystent do kontraktów perpetual na BTC. Claude analizuje dane rynkowe przez serwery MCP tylko do odczytu i rysuje wynik na TradingView, a oparty na regułach Entry Gate decyduje, czy cokolwiek w ogóle do mnie dotrze. Każde zlecenie wymaga mojego własnego Accept.",
+        ctaText: "Zbudowałeś coś, co pilnuje cię uczciwie zamiast przyspieszać? Chętnie posłucham, gdzie postawiłeś granicę.",
+        detailGroups: [
+          {
+            heading: "Analiza z Claude i MCP",
+            items: [
+              "Serwer MCP tylko do odczytu daje Claude migawki rynku, zamknięte świece, wskaźniki, poziomy, dane z instrumentów pochodnych, wyższe interwały, kalendarze i odczyt reżimu rynku. Claude zwraca scenariusz ze strefą wejścia, stopem, celami, wygaśnięciem i jawnymi warunkami, a do konta nie ma żadnego dostępu.",
+              "Drugi MCP steruje TradingView Desktop: jedna komenda robi analizę techniczną od wykresu miesięcznego do 15 minut i rysuje na wykresie poziomy, strefy i luki wartości godziwej, a alerty cenowe dochodzą dopiero po zatwierdzeniu planu. Tylko rysuje i ustawia alerty, nigdy nie handluje.",
+              "Zaczęło się od BTC, a teraz obejmuje wiele altcoinów (SOL, XRP, HYPE, DOGE, LINK, AVAX i inne), a także złoto i USD/EUR.",
+            ],
+          },
+          {
+            heading: "Entry Gate i bezpieczeństwo",
+            items: [
+              "Zamknięte świece 15-minutowe przechodzą przez twarde, wersjonowane reguły: okna czasowe, blokady wokół wydarzeń makro, dzienne i tygodniowe limity strat, przerwa po stopach. Dopiero gdy każdy punkt przejdzie, Claude jest pytany o opinię i może ją tylko zawetować.",
+              "Propozycja trafia na Telegram z przyciskami Accept i Reject. Accept ponownie sprawdza wszystko na świeżej wycenie i wysyła zlecenie limit z dołączonym stopem. Kill switch natychmiast blokuje każdą nową ekspozycję.",
+              "Poświadczenia są rozdzielone według celu: klucze tylko do odczytu dla danych, osobny klucz handlowy używany wyłącznie przez transport bramki i nic wrażliwego w repozytorium, MCP ani kontekście Claude.",
+            ],
+          },
+          {
+            heading: "Terminal, Tailscale i lokalny LLM",
+            items: [
+              "Webowy terminal z widokami Now, Setups, News and macro, Results, Account i Analysis, oparty na zamkniętych świecach, z czasem każdego źródła i wyraźnym oznaczeniem nieświeżych danych.",
+              "Terminal nasłuchuje tylko w mojej sieci Tailscale, więc jest dostępny z telefonu i znikąd indziej.",
+              "Auto-analiza renderuje własne wykresy i wysyła je do lokalnego modelu wizyjnego Ollama obok Claude CLI, więc przegląd wykresów odbywa się na mojej własnej maszynie.",
+            ],
+          },
+          {
+            heading: "Edge Desk i uczciwe wnioski",
+            items: [
+              "Edge Desk to dashboard tylko na papierze, w którym cztery repozytoria handlowe głosują na instrument według stałych reguł, a pomysł handlowy powstaje z tych głosów. Nic w nim nie składa zleceń.",
+              "Backtesty reguł i silnik reżimu Markov/HMM nie pokazały realnej przewagi kierunkowej po kosztach. Wartość bramki to dyscyplina, nie przewidywanie, i projekt mówi o tym otwarcie.",
+              "Cotygodniowe zadanie zapisuje notatkę przeglądową na każdy tydzień ISO na podstawie dziennika, razem z setupami odrzuconymi przez reguły, żeby przegląd nie uczył się tylko z transakcji, które przeszły dalej.",
+            ],
+          },
+        ],
+      },
+    },
+  },
 ];
 
 export function getProjects(locale: Locale): Project[] {
