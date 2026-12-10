@@ -182,7 +182,7 @@ const projectsData: ProjectData[] = [
             items: [
               "Each of the 24 chapters gets a long tutorial: a 12 to 15 minute 16:9 film (1920x1080) built from the chapter's lesson scripts and the same AI-generated voice clips, with on-screen rows anchored to the spoken words, captions and chapter markers. Nothing is recorded twice.",
               "A long written guide accompanies each film on the site, and the film's publication is gated on my approval.",
-              "An extended module per chapter adds a longer quiz, with explained answers, and a final assessment exercise that checks the chapter's skill. The first chapter's film is currently in review.",
+              "An extended module per chapter adds a longer quiz, with explained answers, and a final assessment exercise that checks the chapter's skill. The first chapter, Futures Basics for Beginners, is published: the film is on YouTube and its guide and quiz are on the site.",
             ],
           },
           {
@@ -237,7 +237,7 @@ const projectsData: ProjectData[] = [
             items: [
               "Każdy z 24 rozdziałów dostaje długi tutorial: film 16:9 (1920x1080) trwający 12 do 15 minut, zbudowany ze skryptów lekcji rozdziału i tych samych generowanych przez AI nagrań głosu, z napisami na ekranie zakotwiczonymi w wypowiadanych słowach, napisami i znacznikami rozdziałów. Nic nie jest nagrywane dwa razy.",
               "Do każdego filmu na stronie dołączony jest długi przewodnik pisemny, a publikacja filmu wymaga mojej akceptacji.",
-              "Moduł rozszerzony dla każdego rozdziału dodaje dłuższy quiz z wyjaśnionymi odpowiedziami oraz końcowe ćwiczenie sprawdzające umiejętność z rozdziału. Film pierwszego rozdziału jest obecnie w recenzji.",
+              "Moduł rozszerzony dla każdego rozdziału dodaje dłuższy quiz z wyjaśnionymi odpowiedziami oraz końcowe ćwiczenie sprawdzające umiejętność z rozdziału. Pierwszy rozdział, Futures Basics for Beginners, jest już opublikowany: film jest na YouTube, a przewodnik z quizem na stronie.",
             ],
           },
           {
