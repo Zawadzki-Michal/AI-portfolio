@@ -149,6 +149,94 @@ const projectsData: ProjectData[] = [
     },
   },
   {
+    slug: "day-trading-from-zero-automation",
+    category: "devops",
+    tags: ["automation", "ci-cd", "ai", "education"],
+    relatedPostSlug: "2026-12-10-day-trading-from-zero-automation",
+    content: {
+      en: {
+        title: "Day Trading From Zero: an automated course channel",
+        summary:
+          "An English futures course for beginners, planned as 400 lessons, with a website and a scheduled publishing pipeline to social media. A catalog CSV drives everything, an AI-generated host (always disclosed) presents the lessons, and I approve each one before it goes out.",
+        ctaText: "Automating content too? I'd like to hear how you stop it posting twice.",
+        detailGroups: [
+          {
+            heading: "Website",
+            items: [
+              "An Astro site at daytradingfromzero.com: each lesson has an article, a short video, a quiz and, where it helps, a small interactive exercise such as a tick ladder or a futures symbol decoder.",
+              "Lessons come from the catalog CSV and only editorially approved ones appear in production. Pull requests get a lesson preview build first.",
+              "Page descriptions, canonical links and social card metadata are set per lesson, so a shared link looks right.",
+            ],
+          },
+          {
+            heading: "Content pipeline",
+            items: [
+              "A catalog of 400 lessons in 24 chapters is the source of truth. A small Python CLI validates the catalog and its dependencies, picks the next lesson whose prerequisites are approved, builds its working folder and tracks editorial state.",
+              "Claude Code works the repo under a written contract: no hype, no signals or performance claims, and every number in a script or chart comes from a data file with an assertion, never typed by hand.",
+              "Every paid or external job (voice, render, upload) has an idempotency key in a ledger, so a crash or rerun does not pay or post twice. Only I can approve a lesson for publication.",
+              "The host, Theo, and his voice are AI-generated, and every description says so and uses each platform's synthetic-content setting.",
+            ],
+          },
+          {
+            heading: "Scheduled publishing",
+            items: [
+              "A GitHub Actions cron publishes one approved lesson per day to Instagram Reels and Facebook Reels, with educational image posts on Tuesdays and Thursdays and Facebook text posts. YouTube runs as a local task, because API uploads always arrive as private.",
+              "A git tag per lesson, version and platform is the one-time ledger that prevents a second publication. Daily publishing sits behind a switch, and manual runs default to a dry run.",
+              "The first version skipped any run that started outside a time window. When GitHub delayed the cron by hours two days in a row, nothing was published. It now runs at a fixed time, late runs still publish, and the tag ledger prevents doubles.",
+            ],
+          },
+          {
+            heading: "Quality",
+            items: [
+              "A growth audit of the existing lessons found claims that were too absolute, such as a futures price always following its index and a market order filling at the displayed price. Those lessons were queued for correction before promotion.",
+              "Education only. No signals, no performance claims.",
+            ],
+          },
+        ],
+      },
+      pl: {
+        title: "Day Trading From Zero: zautomatyzowany kanał z kursem",
+        summary:
+          "Angielskojęzyczny kurs futures dla początkujących, zaplanowany na 400 lekcji, ze stroną internetową i zaplanowanym publikowaniem w mediach społecznościowych. Wszystko napędza plik CSV z katalogiem, lekcje prowadzi generowany przez AI prowadzący (zawsze oznaczony), a każdą lekcję zatwierdzam sam, zanim wyjdzie.",
+        ctaText: "Też automatyzujesz treści? Chętnie posłucham, jak zapobiegasz podwójnym publikacjom.",
+        detailGroups: [
+          {
+            heading: "Strona internetowa",
+            items: [
+              "Strona w Astro pod adresem daytradingfromzero.com: każda lekcja ma artykuł, krótki film, quiz i tam, gdzie to pomaga, małe ćwiczenie interaktywne, takie jak drabinka ticków albo dekoder symboli kontraktów futures.",
+              "Lekcje pochodzą z katalogu CSV, a na produkcji pojawiają się tylko te zatwierdzone redakcyjnie. Pull requesty najpierw dostają build z podglądem lekcji.",
+              "Opisy stron, linki kanoniczne i metadane kart społecznościowych są ustawiane dla każdej lekcji, żeby udostępniony link wyglądał dobrze.",
+            ],
+          },
+          {
+            heading: "Pipeline treści",
+            items: [
+              "Źródłem prawdy jest katalog 400 lekcji w 24 rozdziałach. Małe CLI w Pythonie waliduje katalog i zależności, wybiera następną lekcję, której wymagania są zatwierdzone, buduje jej folder roboczy i śledzi stan redakcyjny.",
+              "Claude Code pracuje na repozytorium według spisanego kontraktu: bez hype'u, bez sygnałów i obietnic wyników, a każda liczba w skrypcie lub na wykresie pochodzi z pliku danych z asercją, nigdy nie jest wpisana ręcznie.",
+              "Każde płatne lub zewnętrzne zadanie (głos, render, wysyłka) ma klucz idempotencji w rejestrze, więc awaria lub ponowne uruchomienie nie zapłaci ani nie opublikuje dwa razy. Lekcję do publikacji zatwierdzam wyłącznie ja.",
+              "Prowadzący, Theo, i jego głos są generowane przez AI, a każdy opis to mówi i używa ustawienia treści syntetycznych na danej platformie.",
+            ],
+          },
+          {
+            heading: "Zaplanowane publikowanie",
+            items: [
+              "Cron w GitHub Actions publikuje jedną zatwierdzoną lekcję dziennie na Instagram Reels i Facebook Reels, a do tego edukacyjne posty obrazkowe we wtorki i czwartki oraz posty tekstowe na Facebooku. YouTube działa jako lokalne zadanie, bo wysyłki przez API zawsze trafiają jako prywatne.",
+              "Tag git dla każdej lekcji, wersji i platformy jest jednorazowym rejestrem, który zapobiega drugiej publikacji. Codzienne publikowanie jest za przełącznikiem, a ręczne uruchomienia domyślnie są próbne.",
+              "Pierwsza wersja pomijała każde uruchomienie rozpoczęte poza oknem czasowym. Gdy GitHub opóźnił cron o godziny dwa dni z rzędu, nic nie zostało opublikowane. Teraz zadanie startuje o stałej porze, spóźnione uruchomienia nadal publikują, a rejestr tagów zapobiega dublom.",
+            ],
+          },
+          {
+            heading: "Jakość",
+            items: [
+              "Audyt wzrostu istniejących lekcji wykrył zbyt absolutne twierdzenia, na przykład że cena kontraktu zawsze podąża za indeksem albo że zlecenie rynkowe wypełnia się po wyświetlanej cenie. Te lekcje czekały na poprawkę przed promocją.",
+              "Wyłącznie edukacja. Bez sygnałów i bez obietnic wyników.",
+            ],
+          },
+        ],
+      },
+    },
+  },
+  {
     slug: "automated-publish-pipeline",
     category: "devops",
     tags: ["devops", "automation", "ci-cd", "linkedin"],

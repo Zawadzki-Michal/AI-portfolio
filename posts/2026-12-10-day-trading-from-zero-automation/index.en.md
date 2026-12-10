@@ -1,0 +1,28 @@
+---
+title: "My Cron Job Skipped Every Run, and It Was My Safety Check's Fault"
+date: 2026-12-10
+tags:
+  - automation
+  - devops
+  - ai
+cta_text: "Automating content too? I'd like to hear how you stop it posting twice."
+cta_link: "/collaborate"
+---
+
+Hi, it's Michał again. I've been building a futures course for beginners called [Day Trading From Zero](https://daytradingfromzero.com/), and most of my time has gone into the machinery that gets a lesson from a spreadsheet row to someone's phone.
+
+The plan is 400 lessons in 24 chapters, all in one CSV that is the source of truth. A small Python CLI picks the next lesson whose prerequisites are approved, builds a working folder with the script, article, quiz and descriptions, and then stops until I review it. Claude Code works the repo, guided by a CLAUDE.md that spells out the hard rules: no hype, no profit claims, and every number in a script or chart comes from a data file with an assertion, never typed by hand. The host, Theo, is AI generated, voice included, and every description says so.
+
+The lessons live on an Astro site with an article, a video, a quiz and a small interactive exercise each, like a tick ladder or a symbol decoder. Production only shows lessons I've approved.
+
+![The Day Trading From Zero home page with Theo, the AI-generated host](/posts/2026-12-10-day-trading-from-zero-automation/site-home.webp)
+
+![A lesson page with worked examples and a scenario to try](/posts/2026-12-10-day-trading-from-zero-automation/site-lesson.webp)
+
+Then there's the scheduling. A GitHub Actions cron publishes one approved lesson a day to Instagram Reels and Facebook Reels, with educational image posts on Tuesdays and Thursdays and text posts on Facebook. YouTube is a local task on my machine, because uploads through the API always land as private and something has to flip them to public. Every publication creates a git tag per lesson and platform, and that tag is the one-time ledger, so a rerun can never post the same lesson twice. Daily publishing sits behind a switch, and manual runs default to a dry run.
+
+The bit that taught me something came on 9 and 10 December. I had a guard that skipped the run unless it started inside a time window, which sounded responsible. GitHub delayed the cron by hours both days, the guard decided it was too late, and nothing went out. Haha, a safety check that safely did nothing. Now the job runs at a fixed time, late runs still publish, and the tag ledger is what stops doubles.
+
+The other humbling part was reading my own lessons back. A growth audit I ran found one lesson saying a future rises when the index rises, with no qualification, and another treating a market order as certain to fill at the displayed price. Both wrong enough to re-record. Automating publishing makes you very aware that it also publishes your mistakes faster.
+
+It's education only, no signals and no performance claims. If you automate content too, I'd be curious what your version of that tag ledger looks like.
