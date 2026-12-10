@@ -7,6 +7,7 @@ tags:
   - trading
 cta_text: "Built something that keeps you honest instead of making you faster? I'd like to hear where you drew the line."
 cta_link: "/collaborate"
+linkedin_description: "New post is up — I spent weeks building a decision assistant that talks to Claude, draws on TradingView, and runs trades through hard rules. Then I backtested it and learned something uncomfortable about what it actually does."
 ---
 
 Hi, it's Michał again. Lately most of my evenings after work have gone into one repo, a decision assistant for BTC perpetual futures, and it has grown into more than I planned.
