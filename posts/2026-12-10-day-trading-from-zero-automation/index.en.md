@@ -14,6 +14,8 @@ Hi, it's Michał again. I've been building a futures course for beginners called
 
 The plan is 400 lessons in 24 chapters, all in one CSV that is the source of truth. A small Python CLI picks the next lesson whose prerequisites are approved, builds a working folder with the script, article, quiz and descriptions, and then stops until I review it. Claude Code works the repo, guided by a CLAUDE.md that spells out the hard rules: no hype, no profit claims, and every number in a script or chart comes from a data file with an assertion, never typed by hand. The host, Theo, is AI generated, voice included, and every description says so.
 
+Each chapter then gets a second life. The lesson scripts and the same Theo voice clips are reused to build a 12 to 15 minute 16:9 film for the whole chapter, so nothing is recorded twice. Next to the film sits a long written guide and an extended module with a longer quiz and a final exercise, so a chapter can be watched in short pieces or worked through in one go. The first chapter's film is still in review, so I won't promise a date for the rest.
+
 The lessons live on an Astro site with an article, a video, a quiz and a small interactive exercise each, like a tick ladder or a symbol decoder. Production only shows lessons I've approved.
 
 ![The Day Trading From Zero home page with Theo, the AI-generated host](/posts/2026-12-10-day-trading-from-zero-automation/site-home.webp)

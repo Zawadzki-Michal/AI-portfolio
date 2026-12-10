@@ -178,6 +178,14 @@ const projectsData: ProjectData[] = [
             ],
           },
           {
+            heading: "Chapter tutorials and extended module",
+            items: [
+              "Each of the 24 chapters gets a long tutorial: a 12 to 15 minute 16:9 film (1920x1080) built from the chapter's lesson scripts and the same AI-generated voice clips, with on-screen rows anchored to the spoken words, captions and chapter markers. Nothing is recorded twice.",
+              "A long written guide accompanies each film on the site, and the film's publication is gated on my approval.",
+              "An extended module per chapter adds a longer quiz, with explained answers, and a final assessment exercise that checks the chapter's skill. The first chapter's film is currently in review.",
+            ],
+          },
+          {
             heading: "Scheduled publishing",
             items: [
               "A GitHub Actions cron publishes one approved lesson per day to Instagram Reels and Facebook Reels, with educational image posts on Tuesdays and Thursdays and Facebook text posts. YouTube runs as a local task, because API uploads always arrive as private.",
@@ -215,6 +223,14 @@ const projectsData: ProjectData[] = [
               "Claude Code pracuje na repozytorium według spisanego kontraktu: bez hype'u, bez sygnałów i obietnic wyników, a każda liczba w skrypcie lub na wykresie pochodzi z pliku danych z asercją, nigdy nie jest wpisana ręcznie.",
               "Każde płatne lub zewnętrzne zadanie (głos, render, wysyłka) ma klucz idempotencji w rejestrze, więc awaria lub ponowne uruchomienie nie zapłaci ani nie opublikuje dwa razy. Lekcję do publikacji zatwierdzam wyłącznie ja.",
               "Prowadzący, Theo, i jego głos są generowane przez AI, a każdy opis to mówi i używa ustawienia treści syntetycznych na danej platformie.",
+            ],
+          },
+          {
+            heading: "Tutoriale rozdziałów i moduł rozszerzony",
+            items: [
+              "Każdy z 24 rozdziałów dostaje długi tutorial: film 16:9 (1920x1080) trwający 12 do 15 minut, zbudowany ze skryptów lekcji rozdziału i tych samych generowanych przez AI nagrań głosu, z napisami na ekranie zakotwiczonymi w wypowiadanych słowach, napisami i znacznikami rozdziałów. Nic nie jest nagrywane dwa razy.",
+              "Do każdego filmu na stronie dołączony jest długi przewodnik pisemny, a publikacja filmu wymaga mojej akceptacji.",
+              "Moduł rozszerzony dla każdego rozdziału dodaje dłuższy quiz z wyjaśnionymi odpowiedziami oraz końcowe ćwiczenie sprawdzające umiejętność z rozdziału. Film pierwszego rozdziału jest obecnie w recenzji.",
             ],
           },
           {
