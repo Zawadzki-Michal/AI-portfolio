@@ -7,6 +7,7 @@ tags:
   - ai
 cta_text: "Automating content too? I'd like to hear how you stop it posting twice."
 cta_link: "/collaborate"
+linkedin_description: "New post is up — I built what I thought was a responsible safety check for my scheduled publishing, and it turned out to be the exact reason nothing got posted for two days straight."
 ---
 
 Hi, it's Michał again. I've been building a futures course for beginners called [Day Trading From Zero](https://daytradingfromzero.com/), and most of my time has gone into the machinery that gets a lesson from a spreadsheet row to someone's phone.
