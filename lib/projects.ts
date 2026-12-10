@@ -194,6 +194,13 @@ const projectsData: ProjectData[] = [
             ],
           },
           {
+            heading: "First results",
+            items: [
+              "In the first week on YouTube (3 to 9 December 2026) the channel got 298 views, 116 of them in the last 48 hours, 2 subscribers and about 1 hour of watch time. Small numbers from a brand-new channel, reported as they are.",
+              "One week is too little to say what drove it, so the daily schedule stays an experiment until there is more data to compare.",
+            ],
+          },
+          {
             heading: "Quality",
             items: [
               "A growth audit of the existing lessons found claims that were too absolute, such as a futures price always following its index and a market order filling at the displayed price. Those lessons were queued for correction before promotion.",
@@ -239,6 +246,13 @@ const projectsData: ProjectData[] = [
               "Cron w GitHub Actions publikuje jedną zatwierdzoną lekcję dziennie na Instagram Reels i Facebook Reels, a do tego edukacyjne posty obrazkowe we wtorki i czwartki oraz posty tekstowe na Facebooku. YouTube działa jako lokalne zadanie, bo wysyłki przez API zawsze trafiają jako prywatne.",
               "Tag git dla każdej lekcji, wersji i platformy jest jednorazowym rejestrem, który zapobiega drugiej publikacji. Codzienne publikowanie jest za przełącznikiem, a ręczne uruchomienia domyślnie są próbne.",
               "Pierwsza wersja pomijała każde uruchomienie rozpoczęte poza oknem czasowym. Gdy GitHub opóźnił cron o godziny dwa dni z rzędu, nic nie zostało opublikowane. Teraz zadanie startuje o stałej porze, spóźnione uruchomienia nadal publikują, a rejestr tagów zapobiega dublom.",
+            ],
+          },
+          {
+            heading: "Pierwsze wyniki",
+            items: [
+              "W pierwszym tygodniu na YouTube (3 do 9 grudnia 2026) kanał zebrał 298 wyświetleń, w tym 116 w ostatnich 48 godzinach, 2 subskrybentów i około 1 godziny czasu oglądania. Małe liczby zupełnie nowego kanału, podane takie, jakie są.",
+              "Jeden tydzień to za mało, żeby powiedzieć, co za tym stoi, więc codzienny harmonogram pozostaje eksperymentem, dopóki nie będzie więcej danych do porównania.",
             ],
           },
           {

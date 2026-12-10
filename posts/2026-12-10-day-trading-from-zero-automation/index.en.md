@@ -28,4 +28,8 @@ The bit that taught me something came on 9 and 10 December. I had a guard that s
 
 The other humbling part was reading my own lessons back. A growth audit I ran found one lesson saying a future rises when the index rises, with no qualification, and another treating a market order as certain to fill at the displayed price. Both wrong enough to re-record. Automating publishing makes you very aware that it also publishes your mistakes faster.
 
+And since you might be wondering how it's going: in the first week, 3 to 9 December, the YouTube channel got 298 views and 2 subscribers, with about an hour of total watch time. 116 of those views came in the last 48 hours. That's tiny, and I'm happy to say so out loud. I can't tell yet what drove the jump, the daily schedule or just luck on one short, and one week tells me very little either way.
+
+![YouTube Studio for the first week: 298 views, 116 in the last 48 hours, 2 subscribers and 1 hour of watch time](/posts/2026-12-10-day-trading-from-zero-automation/youtube-first-week.webp)
+
 It's education only, no signals and no performance claims. If you automate content too, I'd be curious what your version of that tag ledger looks like.
